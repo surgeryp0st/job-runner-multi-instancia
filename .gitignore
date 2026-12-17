@@ -1,0 +1,19 @@
+# Java
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# IDE e sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Segredos
+.env
+.env.*
+!.env.example
